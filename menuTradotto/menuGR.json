@@ -93,9 +93,10 @@
       "nome": "Ταρτάρ τόνου",
       "descrizione": "τόνος",
       "prezzo": 16,
-      "immagine": "",
+      "immagine": "piatti/1796476077051_206618_jpg.jpg",
       "allergeni": [
-        "ψάρι"
+        "pesce",
+        "soia"
       ]
     },
     {
