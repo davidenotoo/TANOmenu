@@ -533,8 +533,9 @@
     {
       "nome": "Metodo classico",
       "descrizione": "G. Milazzo",
-      "prezzo": 45,
-      "immagine": ""
+      "prezzo": 35,
+      "immagine": "",
+      "allergeni": []
     },
     {
       "nome": "Bianco di nera",

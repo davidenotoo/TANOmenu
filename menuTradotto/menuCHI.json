@@ -646,6 +646,13 @@
       "prezzo": 28,
       "immagine": "",
       "allergeni": []
+    },
+    {
+      "nome": "Metodo classico",
+      "descrizione": "G. Milazzo",
+      "prezzo": 35,
+      "immagine": "",
+      "allergeni": []
     }
   ]
 }
