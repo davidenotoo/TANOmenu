@@ -638,5 +638,14 @@
       "link": "https://wa.me/393275528211",
       "immagine": "img/webTuned.png"
     }
+  ],
+  "bollicine": [
+    {
+      "nome": "Brut metodo classico",
+      "descrizione": "Murgo",
+      "prezzo": 28,
+      "immagine": "",
+      "allergeni": []
+    }
   ]
 }

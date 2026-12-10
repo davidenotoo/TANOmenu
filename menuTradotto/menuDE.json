@@ -526,8 +526,9 @@
     {
       "nome": "Brut metodo classico",
       "descrizione": "Murgo",
-      "prezzo": 40,
-      "immagine": ""
+      "prezzo": 28,
+      "immagine": "",
+      "allergeni": []
     },
     {
       "nome": "Metodo classico",
